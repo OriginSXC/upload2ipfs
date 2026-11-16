@@ -1,9 +1,9 @@
 const downloadGateways = [
-  "https://api.thegraph.com/ipfs/api/v0/cat?arg=",
-  "https://api.universalprofile.cloud/ipfs/",
   "https://apac.orbitor.dev/ipfs/",
-  "https://ipfs.filebase.io/ipfs/",
+  "https://api.thegraph.com/ipfs/api/v0/cat?arg=",
   "https://eu.orbitor.dev/ipfs/",
+  "https://api.universalprofile.cloud/ipfs/",
+  "https://ipfs.filebase.io/ipfs/",
   "https://gw.ipfs-lens.dev/ipfs/",
   "https://latam.orbitor.dev/ipfs/",
   "https://magic.decentralized-content.com/ipfs/",
