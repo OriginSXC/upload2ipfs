@@ -1,12 +1,14 @@
 {
-  "https://apac.orbitor.dev/ipfs/": 0.17,
-  "https://ipfs.filebase.io/ipfs/": 0.431,
-  "https://api.thegraph.com/ipfs/api/v0/cat?arg=": 0.437,
-  "https://eu.orbitor.dev/ipfs/": 0.509,
-  "https://api.universalprofile.cloud/ipfs/": 0.593,
-  "https://latam.orbitor.dev/ipfs/": 1.207,
-  "https://4everland.io/ipfs/": 1.242,
-  "https://magic.decentralized-content.com/ipfs/": 1.527,
-  "https://ipfs.network.thegraph.com/ipfs/api/v0/cat?arg=": 2.084,
-  "https://ipfs.orbitor.dev/ipfs/": 2.354
+  "https://apac.orbitor.dev/ipfs/": 0.145,
+  "https://api.thegraph.com/ipfs/api/v0/cat?arg=": 0.275,
+  "https://ipfs.filebase.io/ipfs/": 0.332,
+  "https://api.universalprofile.cloud/ipfs/": 0.372,
+  "https://eu.orbitor.dev/ipfs/": 0.422,
+  "https://gw.ipfs-lens.dev/ipfs/": 0.797,
+  "https://latam.orbitor.dev/ipfs/": 1.218,
+  "https://4everland.io/ipfs/": 1.274,
+  "https://magic.decentralized-content.com/ipfs/": 1.315,
+  "https://ipfs.network.thegraph.com/ipfs/api/v0/cat?arg=": 2.022,
+  "https://ipfs.orbitor.dev/ipfs/": 2.22,
+  "https://storry.tv/ipfs/": 7.484
 }
